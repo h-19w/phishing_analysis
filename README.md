@@ -42,7 +42,7 @@ These are associations, not proof that a feature causes a site to be phishing.
 ## How to run
 1. Put `uci-ml-phishing-dataset.csv` in the same folder as the script.
 2. Install dependencies: `pip install -r requirements.txt`
-3. Run: `python pa3.py`
+3. Run: `python phishing_analysis[4].py` (this is the final version)
 
 The script prints all tables and saves `cramers_v.png`.
 
